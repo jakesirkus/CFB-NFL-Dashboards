@@ -59,7 +59,11 @@ def split_kick_turnovers(g):
         if lost and (rest.posteam.notna()&(rest.posteam!=rt)).any():
             first=rows.loc[:k0.name]                       # header rows + the kick
             after=rows.loc[rows.index.difference(first.index)]
-            units.append((fd,first,True)); units.append((fd+0.5,after,False))
+            if not after.is_scrim.fillna(False).astype(bool).any():
+                # the kicking team returned the fumble for a TD: only its PAT follows (2026_12_WAS_ARI) - one lost-kick possession
+                units.append((fd,rows,True))
+            else:
+                units.append((fd,first,True)); units.append((fd+0.5,after,False))
         else:
             units.append((fd,rows,False))
     return units
