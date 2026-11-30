@@ -53,9 +53,11 @@ def split_kick_turnovers(g):
         # a lone re-kicked kickoff wiped out by penalty is not a possession
         if pr.desc.str.contains('No Play',case=False).all() and not pr.is_scrim.any() and pr.play_type.isin(['kickoff','no_play']).all():
             continue
-        k0=pr.iloc[0]; rt=k0.posteam
+        # the kick that counts: skip a kickoff wiped out by penalty and re-kicked (2026_03_CAR_CLE: the re-kick was fumbled)
+        live=pr[~pr.desc.str.contains('No Play',case=False)]
+        k0=live.iloc[0] if len(live) else pr.iloc[0]; rt=k0.posteam
         lost=(k0.play_type in('kickoff','punt')) and (k0.fumble_lost==1) and (k0.fumbled_1_team==rt)
-        rest=pr.iloc[1:]
+        rest=pr.loc[pr.index.difference(rows.loc[:k0.name].index)]
         if lost and (rest.posteam.notna()&(rest.posteam!=rt)).any():
             first=rows.loc[:k0.name]                       # header rows + the kick
             after=rows.loc[rows.index.difference(first.index)]
