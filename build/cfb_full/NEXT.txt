@@ -1,3 +1,4 @@
+Published Dec 12 2026 = out12: CFB Weeks 1-14 (Week 13 rivalry week 69 games + Week 14 conference championships 10 games). Next: ./rebuild_w14.sh pattern (raw combined_raw_w1_14.pkl, out12 -> out13); Army-Navy (Week 15, Dec 12) + bowls (postseason) pending. Predictions = Week 14 (finals).
 Published v55 = out5 (copy out_pub55). Weeks 1-7 complete (62 FBS-involved games).
 Full rebuild: ./rebuild_w1_7.sh (make_tables first if raw changes); then sync_scores, publish (list files first), build_offline.py.
 Overrides: yard_overrides.json, flag_overrides.json, chart_overrides.py. Known feed gap: 5_401866434 Kent St possession after 7:31 Q2 fumble missing.

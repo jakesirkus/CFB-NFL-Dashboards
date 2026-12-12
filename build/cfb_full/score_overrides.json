@@ -294,5 +294,32 @@
    ]
   ],
   "why": "BYU-Kansas wk12, 3rd OT (2-pt round): BYU's successful 2-pt try is missing from the feed; this row is Kansas's failed try - feed BYU 29->31. Official 31-29 BYU (CFBD)."
+ },
+ "401858316663": {
+  "events": [
+   [
+    "Stanford",
+    8
+   ]
+  ],
+  "why": "SMU-Stanford wk13: C.High 12-yd TD at 12:59 Q4; after offsetting fouls the text ends 'M.Ford rush attempt Successful' (2-pt good) - feed 14->22. Official 35-34 Stanford (CFBD)."
+ },
+ "401866471548": {
+  "events": [
+   [
+    "Western Michigan",
+    6
+   ]
+  ],
+  "why": "Miami (OH)-WMU wk13: Chenault 13-yd TD at 4:39 Q3 has no PAT in the text and the feed goes 10->16 (no PAT). Official 28-24 Miami (OH) (CFBD)."
+ },
+ "401874049353": {
+  "events": [
+   [
+    "New Mexico",
+    8
+   ]
+  ],
+  "why": "NDSU-New Mexico wk14: Sibley 1-yd TD at 5:45 Q2; text omits the try but the feed goes 2->10 (2-pt good). Official 30-27 New Mexico (CFBD)."
  }
 }

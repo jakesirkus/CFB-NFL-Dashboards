@@ -275,6 +275,13 @@ def fix(gk, ch):
         x = get(ch, 20)
         if x['team'] == 'Syracuse' and x['result'] == 'Interception' and 'TURNOVER ON DOWNS' in x['playList'][-1]['text']:
             x.update({'result': 'Turnover on Downs', 'color': 'red'})
+    # ---------------- Week 13 ----------------
+    elif gk == '13_401862843':   # UAB - North Texas: UNT's 4:15 punt was muffed and recovered by UNT, but UNT's kick-catch interference
+        x = get(ch, 22)          # wiped it out - UAB kept the ball (flag_overrides.json st_lost False): UNT's drive ends in a punt
+        if x['team'] == 'North Texas' and x['result'] == 'Fumble' and 'Kick Catch Interference' in x['playText']:
+            x.update({'result': 'Punt', 'color': 'gray', 't2': '4:15'})
+            y = get(ch, 23)
+            if y['team'] == 'UAB' and y['how'] == 'FUMB': y['how'] = 'PUNT'
     infer_missing_endings(gk, ch)
     return renum(ch)
 

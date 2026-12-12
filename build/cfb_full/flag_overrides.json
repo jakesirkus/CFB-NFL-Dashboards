@@ -75,5 +75,9 @@
   "fum_lost": true,
   "giveaway": true,
   "why": "Arkansas St-Coastal wk11: this 'Sack' row (text overwritten by the PAT) is the Arkansas St sack-fumble Coastal returned for a TD (CFBD drive result FUMBLE TD, 14 -> 21) - an Arkansas St lost fumble"
+ },
+ "401862843708": {
+  "st_lost": false,
+  "why": "UAB-North Texas wk13: Mims' muffed punt was recovered by UNT, but UNT's kick-catch interference wiped it out - UAB kept the ball at its 29 (next snap UAB 1st down). Not a turnover."
  }
 }

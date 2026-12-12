@@ -43,13 +43,16 @@ def sim(pt, ours):
     return max(difflib.SequenceMatcher(None, norm(n), norm(ours)).ratio() for n in names if n)
 
 # ---------- match PFF games to ours ----------
+# PFF numbers some weeks differently: NCAA 2026 conference championships are PFF week 17 (our CFBD week 14; PFF 14-16 = FCS playoffs /
+# Army-Navy / early bowls). Map such PFF weeks to the dashboard week for the +-1 match (Dec 12 2026).
+PFF_WEEK_AS = {17: 14} if LG == 'cfb' else {}
 votes = defaultdict(lambda: defaultdict(float)); cand = []
 for w in weeks:
     for g in load(w, 'games'):
         sc = g.get('score') or {}; hs, as_ = sc.get('home_team'), sc.get('away_team')
         if hs is None or as_ is None: continue
         for (gk, ow, h, aw, ths, tas) in OURS:
-            if abs(ow - w) > 1: continue
+            if abs(ow - PFF_WEEK_AS.get(w, w)) > 1: continue
             for flip in (False, True):          # neutral sites: home/away may be labelled differently
                 H, A, HS, AS = (h, aw, ths, tas) if not flip else (aw, h, tas, ths)
                 if (HS, AS) != (hs, as_): continue
