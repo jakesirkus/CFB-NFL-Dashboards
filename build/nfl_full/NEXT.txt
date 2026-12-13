@@ -1,3 +1,4 @@
+Published NFL = nfl_v59.html (Weeks 1-13 complete + 10 of 15 Week 14 games: TNF + 1pm Sunday; pbp_new14a.pkl; Dec 13, 2026). Next build: PREV=nfl_v59.html FULLWEEK=15 ... 1..14 (pending LAC-LV, NYG-SEA, LA-SF, BUF-GB SNF, PIT-JAX MNF).
 Published NFL = nfl_v58.html (Weeks 1-12 + 12 of 14 Week 13 games; pbp_new13b.pkl; Dec 6, 2026). Next build: PREV=nfl_v58.html FULLWEEK=14 ... 1..13.
 Template = live_v24.html (assemble_nfl.py applies all UI patches: toggle, rankings, schedule, matchup, lines, early-down SR, off-schedule, big plays).
 Update: curl nflverse play_by_play_2026.csv.gz -> read_csv -> to_pickle /home/claude/data/pbp_newN.pkl ; python3 -I ../pff_fetch.py nfl 2026 <week>
