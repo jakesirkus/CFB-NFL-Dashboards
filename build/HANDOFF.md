@@ -8,7 +8,7 @@ Claude chat so a chat with GitHub access can build **and push** each update.
 - Also published as claude.ai artifacts: CFB "FBS Team Dashboard", NFL "NFL Team Dashboard" (optional to keep updating)
 - Offline single-file copies go to the user's Downloads: `CFB_Dashboard_Weeks_1-N.html` (zipped), `NFL_Dashboard_Weeks_1-N.html`
 
-State (Dec 12, 2026): **CFB Weeks 1-14 (Week 13: 69 games, Week 14 conference championships: 10) — `out12`; Predictions = Week 14 (finals shown)** (rebuild_w14.sh: out10 -> out11 (Wk 13) -> out12 (Wk 14); PFF NCAA week 17 = conference championships, mapped in add_line_stats.py PFF_WEEK_AS). **NFL Weeks 1-13 + 10 of 15 Week 14 games** (nfl_v59.html, Dec 13; next NFL build: PREV=nfl_v59.html FULLWEEK=15).
+State (Dec 12, 2026): **CFB Weeks 1-14 (Week 13: 69 games, Week 14 conference championships: 10) — `out12`; Predictions = Week 14 (finals shown)** (rebuild_w14.sh: out10 -> out11 (Wk 13) -> out12 (Wk 14); PFF NCAA week 17 = conference championships, mapped in add_line_stats.py PFF_WEEK_AS). **NFL Weeks 1-14 + 3 of 16 Week 15 games** (nfl_v60.html, Dec 20; next NFL build: PREV=nfl_v60.html FULLWEEK=16).
 
 ## Layout (run scripts from inside `cfb_full/` or `nfl_full/`)
 
